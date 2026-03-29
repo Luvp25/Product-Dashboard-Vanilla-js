@@ -1,0 +1,1 @@
+This code builds a product dashboard for a business that displays product data from an external API.
